@@ -136,7 +136,7 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1b4d2c28-0e85-4511-b28b-5ab7ffb098e1")
+			(uuid "d8505288-ac50-401e-9ee5-4fdb30fab771")
 			(effects
 				(font
 					(size 1 1)
@@ -148,7 +148,7 @@
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44866155-9c18-46d5-b0b7-f22d001aac75")
+			(uuid "56996de5-72c0-41eb-9b09-1f128c28239c")
 			(effects
 				(font
 					(size 1 1)
@@ -160,18 +160,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f5e159df-8a98-484f-9e09-6bd83a3f99cb")
+			(uuid "b4aa9fe4-7dc9-4a5b-8b48-8018f56f3e57")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 5%"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1508d5e5-e6e0-45c4-a50a-afb2a23ee898")
+			(uuid "4a9b6269-da06-4e78-b371-d532c64b596f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -190,10 +190,42 @@
 				)
 			)
 		)
+		(property "MPN" "NRC06J100TRF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45946cf9-8d6c-43e2-8b99-e9140a5448ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61c49eea-7f96-4b9e-bbfb-73106a7adc09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/48c8a7f4-200d-496c-a7ee-5d7281bc13ed")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -290,7 +322,7 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "041f8bce-f2ed-4fe9-8434-a56523827992")
+			(uuid "c17dc3c6-893f-41a6-9a3f-753c2af78028")
 			(effects
 				(font
 					(size 1 1)
@@ -302,7 +334,7 @@
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ff7ef15e-cd9a-432a-8372-4c4424aa9341")
+			(uuid "3691c4b9-d339-4e85-89d5-cd0df512ef93")
 			(effects
 				(font
 					(size 1 1)
@@ -314,18 +346,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bac1b638-4d94-49b0-b785-9de6c009e5e6")
+			(uuid "4ec7cf5b-7120-4ed9-924d-a5739d511be5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 5%"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d22bdb43-980c-4377-b744-a17644ffbb0e")
+			(uuid "55b75f8d-f11e-469d-893b-bcf0bb894769")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -344,10 +376,42 @@
 				)
 			)
 		)
+		(property "MPN" "NRC06J100TRF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23c91106-415b-46e6-8078-cc25837c99cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e8e125f-81f2-4fab-86cf-29ab010848d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b3e63b74-34ad-40e2-858b-e62eded827fb")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -444,7 +508,7 @@
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b31dad45-1487-407c-9ad0-37bfaef92cec")
+			(uuid "d3425dcd-cb06-4d0e-862e-c8b2f54e15ba")
 			(effects
 				(font
 					(size 1 1)
@@ -456,7 +520,7 @@
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bcc8885d-4b91-4a03-a526-ae2c4ba4570d")
+			(uuid "01d8048e-c182-4b6e-9576-b12d4e8d81a6")
 			(effects
 				(font
 					(size 1 1)
@@ -468,18 +532,18 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "35c6ae1f-ead0-4276-b705-c56d0a9ebc3a")
+			(uuid "51862620-0f6b-49c1-af83-6fef5cb8f67a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor 5%"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a379b07e-490e-4e95-9c4b-891e5b8387df")
+			(uuid "f0ba1e5d-aac1-436c-beff-00c5ce7cf0f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -498,10 +562,42 @@
 				)
 			)
 		)
+		(property "MPN" "KGM15AR70J104JT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10e584d3-dd0a-4e69-aced-46e5655f350b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "931ff4bc-ba72-4e5e-bb43-e3db5b3478e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/677030a8-12d6-4147-a4f7-696b8582c3f4")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -598,7 +694,7 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1ab7dc7c-4e2a-4b57-bea4-0d5fc0ce7267")
+			(uuid "8f86b5f5-eac5-48a2-8af3-e5929c8ce19d")
 			(effects
 				(font
 					(size 1 1)
@@ -610,7 +706,7 @@
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "db090ee3-200b-4d18-ab15-751c23556ba0")
+			(uuid "e800924f-c5bf-435d-a8e1-651ed46f01b2")
 			(effects
 				(font
 					(size 1 1)
@@ -622,18 +718,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7fba6394-952e-4bb9-b7b8-6b85a955d810")
+			(uuid "59e77003-b238-4468-bfbb-38bd8547fcc1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 5%"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b46042ee-d240-474b-b769-37e72480cb2d")
+			(uuid "f5f9e4ee-c8c5-4701-ab7d-6575d202b6e4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -652,10 +748,42 @@
 				)
 			)
 		)
+		(property "MPN" "NRC06J100TRF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f00797ea-68c3-4a19-9e03-298ec9e3269b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c71c8482-f231-4134-a555-7ed8d3a1c27d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/745a4d9a-de82-42c9-9f8b-d3c083a2936e")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -752,7 +880,7 @@
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "3d04ffa6-792b-48d6-8c15-25f66263f1b2")
+			(uuid "b054c3fb-2c40-41f5-bb95-05cd37dd408d")
 			(effects
 				(font
 					(size 1 1)
@@ -764,7 +892,7 @@
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "588019d4-3921-475d-bb51-95f2b54f0410")
+			(uuid "ad912120-bcef-4fce-92c2-653d8e17417e")
 			(effects
 				(font
 					(size 1 1)
@@ -776,18 +904,18 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49919002-ac95-479e-b664-20f5085c81e8")
+			(uuid "453f81d2-e693-4840-9376-e7300079846b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor 5%"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ea5ef073-4bff-45ba-96de-86b57bed3844")
+			(uuid "b70d7d70-6ef9-4cb4-be32-00ca315accf1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -806,10 +934,42 @@
 				)
 			)
 		)
+		(property "MPN" "KGM15AR70J104JT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cfa003a-84be-489f-8bd0-689942c8d8a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97a4b136-a145-4f37-8f67-309309913d16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/ae8421f2-e1f3-4276-b93f-c5891d340016")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -906,7 +1066,7 @@
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f061fb13-5386-4017-8211-8982953c7e14")
+			(uuid "098e0467-2402-46fd-9d1a-cd0850ab74cd")
 			(effects
 				(font
 					(size 1 1)
@@ -918,7 +1078,7 @@
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "94ccf7d0-d792-4209-99b7-72e79ef6df0f")
+			(uuid "112de56c-b9f9-4ec5-84cd-14b4286c7680")
 			(effects
 				(font
 					(size 1 1)
@@ -930,18 +1090,18 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6b5bf8d8-f95b-4f1b-a30d-bd549d05fcc9")
+			(uuid "7ef6a6ef-a888-4f77-8c13-1c98727cdb1d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor 5%"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c82109c-5c01-40db-9e56-10252bad2ccc")
+			(uuid "d8ccecfe-9dd3-4838-b78d-cee79218e4ae")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -960,10 +1120,42 @@
 				)
 			)
 		)
+		(property "MPN" "KGM15AR70J104JT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd0f59ab-bc9d-42e9-9651-aa3f0f4eb32a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5592046d-fd29-481d-8898-410f70e0c235")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/321682ce-744e-428c-9930-b2cb3417ed5c")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1060,7 +1252,7 @@
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "15b7f7f9-3a35-46f1-8e4d-e52fe1968880")
+			(uuid "071e5ee2-d95b-4a59-9e52-2483934211c7")
 			(effects
 				(font
 					(size 1 1)
@@ -1073,7 +1265,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "012054a9-ebfa-4962-97d4-df571cc11195")
+			(uuid "bf7dc4c5-42fb-4ba8-9551-59ed9fed7737")
 			(effects
 				(font
 					(size 1 1)
@@ -1085,7 +1277,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "05b9a20a-49f7-404d-af6d-cd1d91dd3e9c")
+			(uuid "3c6164d9-2cf7-4126-8829-f5f81d23ee74")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1096,10 +1288,36 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f0329c57-79bc-41a5-a81d-4c65b1e38603")
+			(uuid "6ccb7243-dfec-42c2-8438-23cfafda1d65")
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCP3464RT-E/NC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a38678b-f60d-4db8-adc4-b97cceaac325")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "20-UQFN"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65e4c084-d5ea-4611-9310-b1fa89da8d44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1107,6 +1325,14 @@
 		(path "/9de326c8-feb3-47e7-a9b2-106c8f6b4a0f")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "21" "20" "19" "18" "17"
+					"16" "15" "14" "13" "12" "11"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2573,7 +2799,7 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e26095a0-e2c4-4957-9653-1e01d5f59155")
+			(uuid "4098d135-bd7d-4e45-92a1-a38917077536")
 			(effects
 				(font
 					(size 1 1)
@@ -2585,7 +2811,7 @@
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8c0e0ec6-2368-40b1-9799-5050460e5a0b")
+			(uuid "ba7fa77c-70ea-45ab-846e-48c5ee9b4886")
 			(effects
 				(font
 					(size 1 1)
@@ -2597,18 +2823,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "24c1506c-0704-4a02-9c67-8559a3634bf4")
+			(uuid "f631a22b-a7cf-48a0-93db-a0e0f4f87f1d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 5%"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1828d65d-872a-441e-9a2d-0492d755c021")
+			(uuid "adcdbabf-a479-4b39-8c65-af93b2b42529")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2627,10 +2853,42 @@
 				)
 			)
 		)
+		(property "MPN" "NRC06J100TRF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc135682-994f-444b-9f94-78103754ed82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54993e9d-6759-4499-9f9f-7903cc09d7d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/e9b7e6ec-c6c2-4da4-9b3d-a72e0137bbc6")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2727,7 +2985,7 @@
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8efd2e43-7471-4ba4-9377-486967780da4")
+			(uuid "017f07d9-b5e6-4140-a61f-79546edc8c54")
 			(effects
 				(font
 					(size 1 1)
@@ -2735,11 +2993,11 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x10_Socket"
+		(property "Value" "Conn_01x10_Header"
 			(at 0 25.24 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3980133c-cead-4383-a445-3ff24b49c984")
+			(uuid "37cf7e03-5f60-4ee9-abc1-15e99344d4c2")
 			(effects
 				(font
 					(size 1 1)
@@ -2751,7 +3009,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e7d77255-ec97-4e20-993d-12361881654a")
+			(uuid "9b06519d-e3f7-445f-b908-069bae4f16f2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2762,7 +3020,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "492b9d2a-7592-4f53-9eae-afc9dcde1ea1")
+			(uuid "c30ee8f5-5087-4fa9-9d5c-4bd4647215d6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2781,10 +3039,42 @@
 				)
 			)
 		)
+		(property "MPN" "PH1-10-UA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bed9ab8-7b96-4903-9f19-09c81f8038cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "10 pin 2.54mm male header"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72b5959f-8077-49e1-b488-ccf82c6edcd0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/aedaa59d-0796-4023-ae1b-2e57ca80cbeb")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3052,7 +3342,7 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d272db90-2280-4d7d-9360-ddd06fd437af")
+			(uuid "718609b2-9927-44ff-9731-6ae07c124268")
 			(effects
 				(font
 					(size 1 1)
@@ -3064,7 +3354,7 @@
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5bdb602e-d35b-47eb-8b95-af49a897a253")
+			(uuid "32cc9ddb-626d-4ff1-b9d3-e53f85985978")
 			(effects
 				(font
 					(size 1 1)
@@ -3076,18 +3366,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6057fed0-9093-496d-9836-7205b0c4ec74")
+			(uuid "a71c6a7b-4019-4079-ad80-1b99747b4d0d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 5%"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2973dcd1-0197-4427-a1b6-d9ce0f1f95c9")
+			(uuid "7553fbed-42f5-4be7-aa69-87b20bae60a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3106,10 +3396,42 @@
 				)
 			)
 		)
+		(property "MPN" "NRC06J100TRF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10575b9d-5b30-4345-8dd0-2a682f52968f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d02add56-c0ef-42cb-be8f-4fb4a4edc962")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1557d099-93a7-4dc8-8565-7294a48f17b2")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3206,7 +3528,7 @@
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b8e405d8-db60-4101-b6d6-1deef7b67854")
+			(uuid "52be0607-cf70-44bf-919d-260750772083")
 			(effects
 				(font
 					(size 1 1)
@@ -3218,7 +3540,7 @@
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a35d080-fab4-475d-b59d-71b898991fca")
+			(uuid "b2bf0fd4-18c1-41d4-9581-02073f02a2b1")
 			(effects
 				(font
 					(size 1 1)
@@ -3230,18 +3552,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a57485cc-7b7f-46ef-aca7-0513cb56ae9e")
+			(uuid "509d7df8-73c1-4c4a-abe0-fcb02e0723f5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 5%"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b25a9a5-1f38-489d-bbe4-5d751b3ddff8")
+			(uuid "746b44ea-6931-4896-b082-b8f7e44f118e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3260,10 +3582,42 @@
 				)
 			)
 		)
+		(property "MPN" "NRC06J100TRF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71f10a85-568c-4006-a99c-d07f0720be14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfb951e3-e69f-4c62-ad05-9a76dbe97a20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d033e118-74a8-4f48-8450-a44d5b7bf3ad")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3359,7 +3713,7 @@
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5d206af4-b189-4179-a969-e9a46fb608c1")
+			(uuid "4741d55b-de50-4051-9823-c8fa3bf0ca78")
 			(effects
 				(font
 					(size 1 1)
@@ -3367,12 +3721,12 @@
 				)
 			)
 		)
-		(property "Value" "CDC6C"
+		(property "Value" "CDC6CE019200ADLXR"
 			(at 0 1 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f5a8b7dc-f5fd-4f31-bb82-0131e8f76f38")
+			(uuid "b5eb568f-6a7f-4795-b256-fd2b6c251211")
 			(effects
 				(font
 					(size 1 1)
@@ -3385,7 +3739,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "03172cb7-9d5b-4e36-abe7-d9410deb75f8")
+			(uuid "b5d94700-d140-457e-ad8a-dd53448f8f1a")
 			(effects
 				(font
 					(size 1 1)
@@ -3398,7 +3752,33 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a00f9ea3-d6df-460d-af21-33914ffc12dc")
+			(uuid "9c5e5bfa-0a5e-4adf-ad93-dc72bfab0f3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CDC6CE019200ADLXR"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd81d192-67d8-4902-bf49-e5129c76e3f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "DLX0004A"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3722103-b77c-4543-a3eb-934de989b5fd")
 			(effects
 				(font
 					(size 1 1)
@@ -3409,6 +3789,12 @@
 		(path "/826c8953-e8e2-4cb2-ab06-b1c1d222980b")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3542,7 +3928,7 @@
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "784e42e0-aba4-487c-b01d-de5bed5dac7c")
+			(uuid "7f72cc19-8d0d-4175-b1a7-ed6636c99a2d")
 			(effects
 				(font
 					(size 1 1)
@@ -3550,11 +3936,11 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x10_Socket"
+		(property "Value" "Conn_01x10_Header"
 			(at 0 25.24 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2467978-da0e-4376-9b46-290d007bae33")
+			(uuid "56e89d9c-c0d7-4275-937b-1667e82a4c00")
 			(effects
 				(font
 					(size 1 1)
@@ -3566,7 +3952,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f459a865-55b0-450f-b3df-206f2fa471ae")
+			(uuid "5d1e292a-1242-464c-bdf9-0737b8262cbe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3577,7 +3963,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9b4ce3f6-3db2-4873-84a2-c86151fb1a1f")
+			(uuid "5047eb11-df97-4007-8025-37527792b798")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3596,10 +3982,42 @@
 				)
 			)
 		)
+		(property "MPN" "PH1-10-UA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1ac8f39-ed06-4919-9b79-a2a382e49769")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "10 pin 2.54mm male header"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f0f7910-f8fe-4661-99e0-6a9ed8d28f9a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/930a8cb2-468b-4361-872c-51568f999933")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3867,7 +4285,7 @@
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a76573b5-8703-43ee-8568-c0ebef7f0d7e")
+			(uuid "98a15ad5-dd31-4555-a20a-7f4d227b39d6")
 			(effects
 				(font
 					(size 1 1)
@@ -3879,7 +4297,7 @@
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d2fe07b8-4e69-4b9b-bd15-0cb419742fce")
+			(uuid "106ccf4a-4e88-45c1-a93b-4ea039f724a0")
 			(effects
 				(font
 					(size 1 1)
@@ -3891,18 +4309,18 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e5ff52f8-1ea2-45e3-8820-e08f7bed44ac")
+			(uuid "d1bbe84e-79c0-4907-b506-81a062580b2d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor 5%"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b09ff14e-3279-4cd6-b31e-c22e9f655ef5")
+			(uuid "55d73843-f927-45b0-85a4-bcd1a331d847")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3921,10 +4339,42 @@
 				)
 			)
 		)
+		(property "MPN" "KGM15AR70J104JT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f819a3e3-68be-45f7-b800-b3f122b71286")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "381ec77a-6748-4fe0-9d1e-404658c1ac59")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/79fbaffd-1f03-48e2-8dfa-a4e9fe26290e")
 		(sheetname "/")
 		(sheetfile "MCP346xR-Breakout.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line

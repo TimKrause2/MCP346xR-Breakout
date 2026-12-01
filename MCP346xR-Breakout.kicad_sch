@@ -2204,7 +2204,18 @@
 				)
 			)
 		)
-		(property "MPN" "Any material 5%"
+		(property "MPN" "NRC06J100TRF"
+			(at 184.15 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 184.15 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -2297,7 +2308,18 @@
 				)
 			)
 		)
-		(property "MPN" "Ceramic 10V+"
+		(property "MPN" "KGM15AR70J104JT"
+			(at 177.8 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 177.8 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -2387,7 +2409,18 @@
 				)
 			)
 		)
-		(property "MPN" "Any material 5%"
+		(property "MPN" "NRC06J100TRF"
+			(at 184.15 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 184.15 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -2480,7 +2513,18 @@
 				)
 			)
 		)
-		(property "MPN" "Ceramic 10V+"
+		(property "MPN" "KGM15AR70J104JT"
+			(at 186.69 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 186.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -2570,7 +2614,18 @@
 				)
 			)
 		)
-		(property "MPN" "Any material 5%"
+		(property "MPN" "NRC06J100TRF"
+			(at 184.15 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 184.15 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -2663,7 +2718,18 @@
 				)
 			)
 		)
-		(property "MPN" "Ceramic 10V+"
+		(property "MPN" "KGM15AR70J104JT"
+			(at 210.82 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 210.82 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -2765,6 +2831,17 @@
 				)
 			)
 		)
+		(property "Package" "DLX0004A"
+			(at 142.24 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "4bfdf61f-08a9-4af1-b081-177dec80ebd2")
 		)
@@ -2851,7 +2928,18 @@
 				)
 			)
 		)
-		(property "MPN" "PinHeader_1x10_P2.54mm_Vertical"
+		(property "MPN" "PH1-10-UA"
+			(at 218.44 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "10 pin 2.54mm male header"
 			(at 218.44 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2969,6 +3057,17 @@
 			)
 		)
 		(property "MPN" "MCP3464RT-E/NC"
+			(at 107.95 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "20-UQFN"
 			(at 107.95 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3118,7 +3217,18 @@
 				)
 			)
 		)
-		(property "MPN" "Ceramic 10V+"
+		(property "MPN" "KGM15AR70J104JT"
+			(at 201.93 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 201.93 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3209,7 +3319,18 @@
 				)
 			)
 		)
-		(property "MPN" "PinHeader_1x10_P2.54mm_Vertical"
+		(property "MPN" "PH1-10-UA"
+			(at 85.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "10 pin 2.54mm male header"
 			(at 85.09 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3323,7 +3444,18 @@
 				)
 			)
 		)
-		(property "MPN" "Any material 5%"
+		(property "MPN" "NRC06J100TRF"
+			(at 184.15 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 184.15 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -3413,7 +3545,18 @@
 				)
 			)
 		)
-		(property "MPN" "Any material 5%"
+		(property "MPN" "NRC06J100TRF"
+			(at 184.15 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 184.15 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -3503,7 +3646,18 @@
 				)
 			)
 		)
-		(property "MPN" "Any material 5%"
+		(property "MPN" "NRC06J100TRF"
+			(at 184.15 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 184.15 64.77 90)
 			(hide yes)
 			(show_name no)
